@@ -7,7 +7,7 @@ The Android MiniClient has 2 built-in video players, each with pros and cons.  T
 ## Android MiniClient vs HD300 vs Full Client
 
 Feature | Android | HD300<sup>1</sup> | Full Client<sup>2</sup>
---------|---------|-------|------------
+--------| :---: | :---: | :---:
 DVD Playback            | N | Y | Y
 BluRay Playback         | N | Y | Y
 Comskip                 | Y | Y | Y
