@@ -1,5 +1,8 @@
-Welcome to the sagetv-miniclient wiki!
+## What is the Android MiniClient?
 
+The Android MiniClient is an Android App that does it's best to emulate an HD300.  In terms of the UI experience it should look and feel like the HD300 extender.
+
+The Android MiniClient has 2 built-in video players, each with pros and cons.  The default player is IJKPlayer and it is capable of playing back almost any video format, since it is based on ffmpeg.  The MiniClient also supports ExoPlayer which is decent player, fast and lightweight, but it struggles on certain file formats.
 
 ## Android MiniClient vs HD300 vs Full Client
 
@@ -18,6 +21,7 @@ H.262 (MPEG2)           | Y<sup>4</sup> | Y | Y
 MPEG2TS                 | Y | Y | Y
 MPEG2PS                 | Y | Y | Y
 IR Remote Support       | N<sup>5</sup> | Y | Y<sup>6</sup>
+Audio Pass-through      | Y<sup>7</sup> | Y | Y
 
 **Notes**
 * <sup>1</sup> Includes HD300 and other Extenders
@@ -26,3 +30,4 @@ IR Remote Support       | N<sup>5</sup> | Y | Y<sup>6</sup>
 * <sup>4</sup> Performance dependent on whether your device has hardware decoder support
 * <sup>5</sup> Android TV boxes use their own remote, but you can hook up a FLIRC to support other IR based remotes
 * <sup>6</sup> Requires additional hardware for IR support
+* <sup>7</sup> Audio Pass-Through available when using ExoPlayer player.  IJKPlayer does not support it.
