@@ -15,6 +15,8 @@ CC (Embedded captions)  | N | Y | Y
 H.264                   | Y<sup>4</sup> | Y | Y
 H.265                   | Y<sup>4</sup> | N | Y
 H.262 (MPEG2)           | Y<sup>4</sup> | Y | Y
+MPEG2TS                 | Y | Y | Y
+MPEG2PS                 | Y | Y | Y
 IR Remote Support       | N<sup>5</sup> | Y | Y<sup>6</sup>
 
 **Notes**
