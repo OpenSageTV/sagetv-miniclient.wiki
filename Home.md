@@ -14,7 +14,7 @@ Comskip                 | Y | Y | Y
 Placeshifting           | Y | Y | Y 
 Native Output Switching | N<sup>3</sup> | Y | Y
 SRT Subtitles           | Y | Y | Y 
-CC (Embedded captions)  | N | Y | Y 
+CC (Embedded captions)  | N | Y | N 
 H.264                   | Y<sup>4</sup> | Y | Y
 H.265                   | Y<sup>4</sup> | N | Y
 H.262 (MPEG2)           | Y<sup>4</sup> | Y | Y
