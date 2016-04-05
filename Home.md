@@ -12,7 +12,7 @@ DVD Playback            | N | Y | Y
 BluRay Playback         | N | Y | Y
 Comskip                 | Y | Y | Y
 Placeshifting           | Y | Y | Y 
-Native Output Switching | N<sup>3</sup> | Y | Y
+Native Output Switching | N<sup>3</sup> | Y | N
 SRT Subtitles           | Y | Y | Y 
 CC (Embedded captions)  | N | Y | N 
 H.264                   | Y<sup>4</sup> | Y | Y
