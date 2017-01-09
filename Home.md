@@ -15,9 +15,9 @@ Placeshifting           | Y | Y | Y
 Native Output Switching | N<sup>3</sup> | Y | N
 SRT Subtitles           | Y | Y | Y 
 CC (Embedded captions)  | N | Y | N 
-H.264                   | Y<sup>4</sup> | Y | Y
-H.265                   | Y<sup>4</sup> | N | Y
-H.262 (MPEG2)           | Y<sup>4</sup> | Y | Y
+H.264                   | Y<sup>4</sup> | Y | Y<sup>8</sup>
+H.265                   | Y<sup>4</sup> | N | Y<sup>8</sup>
+H.262 (MPEG2)           | Y<sup>4</sup> | Y | Y<sup>8</sup>
 MPEG2TS                 | Y | Y | Y
 MPEG2PS                 | Y | Y | Y
 IR Remote Support       | N<sup>5</sup> | Y | Y<sup>6</sup>
@@ -31,3 +31,4 @@ Audio Pass-through      | Y<sup>7</sup> | Y | Y
 * <sup>5</sup> Android TV boxes use their own remote, but you can hook up a FLIRC to support other IR based remotes
 * <sup>6</sup> Requires additional hardware for IR support
 * <sup>7</sup> Audio Pass-Through available when using ExoPlayer player.  IJKPlayer does not support it.
+* <sup>8</sup> Requires Windows Codecs.  Performance based on hardware/software codec support.
