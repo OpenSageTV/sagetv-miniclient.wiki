@@ -32,3 +32,17 @@ Audio Pass-through      | Y<sup>7</sup> | Y | Y
 * <sup>6</sup> Requires additional hardware for IR support
 * <sup>7</sup> Audio Pass-Through available when using ExoPlayer player.  IJKPlayer does not support it.
 * <sup>8</sup> Requires Windows Codecs.  Performance based on hardware/software codec support.
+
+## Configuring Subtitles with OpenDCT/HDHomeRunPrime
+
+To enable subtitles do this in OPENDCT properties make sure to shutdown opendct first.
+
+`consumer.ffmpeg.ccextractor_all_streams=true`
+
+Once you enable cc to true you need to set the settings below and save.
+
+`consumer.ffmpeg.upload_id_enabled=false`
+`consumer.raw.upload_id_enabled=false`
+
+
+
